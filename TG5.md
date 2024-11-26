@@ -1,0 +1,2 @@
+![image](https://github.com/user-attachments/assets/e13fabf0-f8a9-4502-947f-3b38facda58c)
+Agendamento (Classe): Funções: CriarAgendamento(cliente, barbeiro, serviço, data, hora) EditarAgendamento(agendamentoId, novoCliente, novoBarbeiro, novoServiço, novaData, novaHora) CancelarAgendamento(agendamentoId) VisualizarAgendamento(agendamentoId) ConfirmarAgendamento(agendamentoId)
