@@ -11,3 +11,31 @@ Wireframe
 
 1 TELA
 ![314265975-57355e4b-1095-4ab8-9f67-956d2b115929](https://github.com/user-attachments/assets/26cdc864-dc1f-460c-b70b-13f0b1b7b07c)
+Elementos e objetivos da tela inicial do site da barbearia Dois Irmãos:
+
+Elementos:
+
+-Logotipo: "Dois Irmãos" em letras maiúsculas com uma fonte moderna e elegante, representando a marca da barbearia.
+-Slogan: "Mude sua forma de cortar cabelo", posicionado abaixo do logotipo, definindo o valor principal da empresa.
+-Menu de navegação: Opções de navegação na parte superior da tela, incluindo "Serviços", "Sobre Nós", "Nosso Time", "Atendimento" e "Agende Seu Horário".
+-Seção "Sobre Nós": Um breve texto sobre a barbearia, destacando seus diferenciais, como profissionais qualificados, técnicas tradicionais e produtos de alta qualidade.
+-Seção "Serviços": Uma lista dos serviços oferecidos, com descrições concisas e preços.
+-Seção "Nosso Time": Fotos e breves descrições dos barbeiros, criando uma conexão pessoal com os clientes.
+-Seção "Atendimento": Informações sobre como entrar em contato com a barbearia, incluindo telefone, e-mail e endereço.
+-Botão "Agende Seu Horário": Um botão de destaque que leva o cliente diretamente para a página de agendamento online.
+-Depoimentos: Citações positivas de clientes satisfeitos, aumentando a confiança na barbearia.
+-Redes sociais: Ícones das redes sociais da barbearia, permitindo que os clientes se conectem com a empresa.
+
+Objetivos:
+
+-Atrair a atenção do cliente: A imagem de fundo e o slogan convidativos atraem a atenção do cliente e despertam seu interesse.
+-Comunicar o valor da marca: O texto e as imagens transmitem a qualidade dos serviços, a experiência relaxante e o foco no bem-estar do cliente.
+-Facilitar a navegação: O menu de navegação intuitivo facilita a busca por informações e serviços.
+-Gerar leads: O botão "Agende Seu Horário" facilita o agendamento de serviços e aumenta as conversões.
+-Criar uma conexão com o cliente: As fotos, depoimentos e redes sociais permitem que os clientes se conectem com a barbearia e seus profissionais.
+-Estabelecer uma presença online: O site profissional da barbearia aumenta sua visibilidade online e facilita o contato com novos clientes.
+
+A tela inicial do site da barbearia Dois Irmãos é eficaz em atrair a atenção do cliente, comunicar o valor da marca, facilitar a navegação, gerar leads e criar uma conexão com o cliente. O site é um importante instrumento para o sucesso da barbearia no mundo digital.
+
+2 TELA
+![image](https://github.com/user-attachments/assets/69c7ebe6-1266-4ac3-b046-5216b8483ecf)
