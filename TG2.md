@@ -39,3 +39,27 @@ A tela inicial do site da barbearia Dois Irmãos é eficaz em atrair a atenção
 
 2 TELA
 ![image](https://github.com/user-attachments/assets/69c7ebe6-1266-4ac3-b046-5216b8483ecf)
+Elementos e objetivos da tela de serviços do site da barbearia Dois Irmãos:
+
+Objetivos:
+
+-Atrair a atenção do cliente: Com uma cor chamativa passa a mensagem desejada.
+-Comunicar o valor dos cortes: O texto mostra os serviços disponíveis na barbearia junto com uma breve descrição do que vem junto.
+-Facilitar a navegação: O menu de navegação intuitivo facilita a busca por informações e serviços.
+
+3 TELA
+![image](https://github.com/user-attachments/assets/a6fcd05a-d7e2-4812-b222-61f6422c0020)
+Elementos e objetivos da tela de sobre nós do site da barbearia Dois Irmãos:
+
+Objetivos:
+
+-Atrair a atenção do cliente: Com uma breve descrição sobre a barbearia e como ela trabalha e com oque.
+
+4 TELA
+![image](https://github.com/user-attachments/assets/a35692b7-5b9b-4907-b2ce-01ee72f988cf)
+Elementos e objetivos da tela nosso time do site da barbearia Dois Irmãos:
+
+Objetivos:
+
+-Atrair a atenção do cliente: Com uma breve descrição sobre as pessoas que trabalham na barbearia e seus cargos.
+-Contato: na parte inferior o site informa os horários, telefone, contato e redes sociais de maneira simples e clara para o olhar de todos os usuários
